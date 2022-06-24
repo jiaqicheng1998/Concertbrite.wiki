@@ -14,4 +14,8 @@ Concertbrite is a mock app of Eventbrite. In Concertbrite, you can see concert e
 * UPDATE: Users can update the registration information (contact info/need a parking space or not).
 * DELETE: Users can cancel their registration if they don't want to go. 
 
+# Database
+![image](https://user-images.githubusercontent.com/65794980/175666604-e7f77700-5eca-45bd-9296-8acf732a1f20.png)
+
+
 
