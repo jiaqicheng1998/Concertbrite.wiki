@@ -18,21 +18,6 @@ Concertbrite is a mock app of Eventbrite. In Concertbrite, you can see concert e
 ![image](https://user-images.githubusercontent.com/65794980/175666604-e7f77700-5eca-45bd-9296-8acf732a1f20.png)
 
 # State Shape
-store = {
-    session: {},
-    events: {
-        eventId: {
-                eventData,
-                user: (userData of host)
-            }
-        }
-    registerations: {
-        registerationId: {
-            ticketData,
-            user: {userData of who registered},
-            event: {eventData for this event}
-        },
-    }
-}
+![image](https://user-images.githubusercontent.com/65794980/175667545-dd1e1a46-3d2e-4b27-9921-504d75825175.png)
 
 
